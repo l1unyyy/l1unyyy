@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title">
+  <title id="title">l1unyyy — Python, Telegram, Music</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#161420"/>
+      <stop offset="1" stop-color="#40264d"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffcfaa"/>
+      <stop offset="1" stop-color="#fa819e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#f8a5bd" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#f8a5bd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="340" rx="24" fill="url(#sky)"/>
+  <ellipse cx="772" cy="177" rx="212" ry="155" fill="url(#glow)"/>
+  <g fill="none" stroke="#f8c5e0" opacity=".32">
+    <circle cx="772" cy="150" r="104"/>
+    <circle cx="772" cy="150" r="120"/>
+  </g>
+  <circle cx="772" cy="150" r="85" fill="url(#sun)"/>
+  <path d="M629 199h286v99H629z" fill="#35233f"/>
+  <path d="M628 199h288" stroke="#ffb5c8" opacity=".56"/>
+  <g stroke="#ffbcce" stroke-linecap="round" fill="none" opacity=".58">
+    <path d="M708 215h127m-110 16h90m-101 18h116m-88 18h61m-47 16h34"/>
+    <path d="M650 249h36l13-20 15 38 16-25 13 7h25" opacity=".55"/>
+  </g>
+  <text x="64" y="106" fill="#f3b3cf" font-family="monospace" font-size="17" letter-spacing="3">PHEOPHORE</text>
+  <text x="58" y="207" fill="#fff2ec" font-family="Georgia, serif" font-size="98">l1unyyy</text>
+  <text x="65" y="255" fill="#e1cadc" font-family="sans-serif" font-size="19">Python · Telegram · Music</text>
+</svg>
