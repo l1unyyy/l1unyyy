@@ -4,11 +4,23 @@
 
 I'm learning software development by building Telegram tools: **loadF**, a music bot and Mini App, and **get2id**, a bot for looking up Telegram IDs.
 
-## Tech stack
-
-![Python](https://img.shields.io/badge/Python-272032?logo=python)
-![aiogram](https://img.shields.io/badge/aiogram-272032?logo=telegram)
-![SQLite](https://img.shields.io/badge/SQLite-272032?logo=sqlite)
+<h2>Tech stack</h2>
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python" width="72" height="72" alt="Python"><br>
+      <b>Python</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/aiogram.png?size=144" width="72" height="72" alt="aiogram"><br>
+      <b>aiogram</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=sqlite" width="72" height="72" alt="SQLite"><br>
+      <b>SQLite</b>
+    </td>
+  </tr>
+</table>
 
 ## loadF
 
