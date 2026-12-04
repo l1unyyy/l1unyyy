@@ -20,7 +20,7 @@ I'm learning software development by building Telegram tools: **loadF**, a music
       <b>SQLite</b>
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=MySQL" width="72" height="72" alt="MySQL"><br>
+      <img src="https://skillicons.dev/icons?i=mysql" width="72" height="72" alt="mysql"><br>
       <b>MySQL</b>
     </td>
   </tr>
