@@ -19,6 +19,10 @@ I'm learning software development by building Telegram tools: **loadF**, a music
       <img src="https://skillicons.dev/icons?i=sqlite" width="72" height="72" alt="SQLite"><br>
       <b>SQLite</b>
     </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=MySQL" width="72" height="72" alt="MySQL"><br>
+      <b>MySQL</b>
+    </td>
   </tr>
 </table>
 
