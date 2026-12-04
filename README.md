@@ -23,6 +23,10 @@ I'm learning software development by building Telegram tools: **loadF**, a music
       <img src="https://skillicons.dev/icons?i=mysql" width="72" height="72" alt="mysql"><br>
       <b>MySQL</b>
     </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git" width="72" height="72" alt="git"><br>
+      <b>Git</b>
+    </td>
   </tr>
 </table>
 
