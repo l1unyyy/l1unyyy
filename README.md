@@ -30,7 +30,7 @@ I'm learning software development by building Telegram tools: **loadF**, a music
   </tr>
 </table>
 
-[![Codewars](https://codewars.com)](https://codewars.com)
+[![Codewars](https://www.codewars.com/users/l1unyyy)](https://www.codewars.com/users/l1unyyy)
 
 ## loadF
 
