@@ -1,5 +1,5 @@
-![l1unyyy — Python, Telegram, Music](banner1.svg?v=3)
-![About me](about.svg?v=1)
+
+![About me](about.svg?v=2)
 
 <h2>Tech stack</h2>
 <table>
