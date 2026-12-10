@@ -1,4 +1,4 @@
-![l1unyyy — Python, Telegram, Music](banner.svg?v=3)
+![l1unyyy — Python, Telegram, Music](banner1.svg)
 
 ## About me
 
