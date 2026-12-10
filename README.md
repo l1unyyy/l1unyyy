@@ -1,5 +1,5 @@
 
-![About me](about.svg?v=2)
+![About me](about1.svg)
 
 <h2>Tech stack</h2>
 <table>
