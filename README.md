@@ -1,6 +1,10 @@
 
 ![About me](about1.svg)
 
+<a href="https://www.codewars.com/users/l1unyyy">
+  <img src="https://www.codewars.com/users/l1unyyy/badges/large" alt="Codewars">
+</a>
+
 <h2>Tech stack</h2>
 <table>
   <tr>
@@ -27,9 +31,7 @@
   </tr>
 </table>
 
-<a href="https://www.codewars.com/users/l1unyyy">
-  <img src="https://www.codewars.com/users/l1unyyy/badges/large" alt="Codewars">
-</a>
+
 
 
 
