@@ -1,8 +1,5 @@
 ![l1unyyy — Python, Telegram, Music](banner1.svg?v=3)
-
-## About me
-
-I'm learning software development by building Telegram tools: **loadF**, a music bot and Mini App, and **get2id**, a bot for looking up Telegram IDs.
+![About me](about.svg?v=1)
 
 <h2>Tech stack</h2>
 <table>
