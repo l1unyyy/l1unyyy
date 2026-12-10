@@ -29,7 +29,7 @@ I'm learning software development by building Telegram tools: **loadF**, a music
     </td>
   </tr>
 </table>
-[![Codewars](https://codewars.com/users/l1unyyy/badges/large)](https://codewars.com)
+[![Codewars](https://www.codewars.com/users/l1unyyy/badges/large)]
 
 
 ## loadF
