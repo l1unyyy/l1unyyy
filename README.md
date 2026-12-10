@@ -29,7 +29,8 @@ I'm learning software development by building Telegram tools: **loadF**, a music
     </td>
   </tr>
 </table>
-[![Codewars](https://codewars.com)](https://www.codewars.com/users/l1unyyy)
+[![Codewars](https://codewars.com/users/l1unyyy/badges/large)](https://codewars.com)
+
 
 ## loadF
 
