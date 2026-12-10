@@ -30,6 +30,8 @@ I'm learning software development by building Telegram tools: **loadF**, a music
   </tr>
 </table>
 
+[![Codewars](https://codewars.com)](https://codewars.com)
+
 ## loadF
 
 | Component | What it does |
