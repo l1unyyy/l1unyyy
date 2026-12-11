@@ -5,6 +5,8 @@
   <img src="https://www.codewars.com/users/l1unyyy/badges/large" alt="Codewars">
 </a>
 
+[![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=laconyxz&layout=compact)](https://wakatime.com)
+
 <h2>Tech stack</h2>
 <table>
   <tr>
